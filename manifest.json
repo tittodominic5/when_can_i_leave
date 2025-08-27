@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "When Can I Leave?",
+  "version": "1.1.0",
+  "icons": {
+    "16": "clock.png",
+    "32": "clock.png",
+    "48": "clock.png",
+    "128": "clock.png"
+  },
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_icon": {
+      "16": "clock.png",
+      "32": "clock.png",
+      "48": "clock.png",
+      "128": "clock.png"
+    },
+    "default_title": "When Can I Leave?",
+    "default_popup": "ui/build/index.html"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["content-script.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
